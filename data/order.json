@@ -1,0 +1,46 @@
+[
+  {
+    "order_id": "ORD-001",
+    "customer_name": "Nguyễn Minh Anh",
+    "phone": "0909123456",
+    "event_date": "2026-12-20",
+    "setup_time": "07:00",
+    "status": "confirmed",
+    "delivery_address": "Trung tâm Hội nghị White Palace, Phú Nhuận, TP.HCM",
+    "items": [
+      {"sku": "EQ-001", "name": "Bàn tròn tiệc 1.6m", "qty": 20},
+      {"sku": "EQ-002", "name": "Ghế banquet có áo phủ", "qty": 200},
+      {"sku": "EQ-003", "name": "Loa kéo công suất lớn 1000W", "qty": 2}
+    ],
+    "total_vnd": 11500000
+  },
+  {
+    "order_id": "ORD-002",
+    "customer_name": "Trần Quốc Bảo",
+    "phone": "0912345678",
+    "event_date": "2026-12-18",
+    "setup_time": "14:00",
+    "status": "delivering",
+    "delivery_address": "Khu đô thị Sala, TP. Thủ Đức, TP.HCM",
+    "items": [
+      {"sku": "EQ-004", "name": "Sân khấu lắp ghép 4m x 6m", "qty": 1},
+      {"sku": "EQ-005", "name": "Khung backdrop sắt 3m x 5m", "qty": 1},
+      {"sku": "EQ-006", "name": "Đèn Par LED sân khấu", "qty": 12}
+    ],
+    "total_vnd": 14800000
+  },
+  {
+    "order_id": "ORD-003",
+    "customer_name": "Lê Thu Hà",
+    "phone": "0988777666",
+    "event_date": "2026-12-10",
+    "setup_time": "08:30",
+    "status": "completed",
+    "delivery_address": "Trường ĐH KHTN, 227 Nguyễn Văn Cừ, Q.5, TP.HCM",
+    "items": [
+      {"sku": "EQ-005", "name": "Khung backdrop sắt 3m x 5m", "qty": 2},
+      {"sku": "EQ-003", "name": "Loa kéo công suất lớn 1000W", "qty": 1}
+    ],
+    "total_vnd": 4200000
+  }
+]
