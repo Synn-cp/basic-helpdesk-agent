@@ -1,0 +1,84 @@
+=== HELPDESK AGENT (VIET EVENTORY) - LAB BUỔI 1 ===
+Run time: 2026-12-14 20:26:21
+
+--- CÂU HỎI 1 ---
+Query       : Shop ơi kiểm tra giúp mình tình trạng đơn ORD-001 với, số điện thoại mình là 0909123456.
+Intent JSON : {"intent":"order_lookup","order_id":"ORD-001","phone":"0909123456"}
+Stop reason : completed
+Steps used  : 2
+Tokens used : 1903
+Trace:
+  [Intent] {"intent":"order_lookup","order_id":"ORD-001","phone":"0909123456"}
+  [Step 1] Tool call: lookup_order({'order_id': 'ORD-001', 'phone': '0909123456'})
+  [Step 1] Observation: {"found": true, "orders": [{"order_id": "ORD-001", "customer_name": "Nguyễn Minh Anh", "phone": "0909123456", "event_date": "2026-12-20", "setup_time": "07:00", "status": "confirmed", "delivery_address": "Trung tâm Hội nghị White Palace, Phú Nhuận, TP.HCM", "items": [{"sku": "EQ-001", "name": "Bàn tròn tiệc 1.6m", "qty": 20}, {"sku": "EQ-002", "name": "Ghế banquet có áo phủ", "qty": 200}, {"sku": "EQ-003", "name": "Loa kéo công suất lớn 1000W", "qty": 2}], "total_vnd": 11500000}]}
+  [Step 2] Final answer generated (tokens_used=1903)
+Final Answer:
+Chào bạn Nguyễn Minh Anh,
+
+Đơn hàng **ORD-001** của bạn đã được xác nhận với thông tin như sau:
+
+- **Trạng thái:** Đã xác nhận (confirmed)
+- **Ngày sự kiện:** 20/12/2026
+- **Thời gian setup:** 07:00
+- **Địa chỉ giao hàng:** Trung tâm Hội nghị White Palace, Phú Nhuận, TP.HCM
+- **Tổng tiền:** 11.500.000 VNĐ
+
+**Danh mục thiết bị:**
+1. Bàn tròn tiệc 1.6m (EQ-001) – 20 cái
+2. Ghế banquet có áo phủ (EQ-002) – 200 cái
+3. Loa kéo công suất lớn 1000W (EQ-003) – 2 cái
+
+Nếu bạn cần hỗ trợ thêm hoặc muốn thay đổi thông tin, hãy liên hệ với chúng tôi nhé!
+
+--- CÂU HỎI 2 ---
+Query       : Cuối tuần này bên Viet Eventory còn 20 bàn tròn tiệc và sân khấu lắp ghép không? Báo giá thuê dự kiến giúp mình luôn nhé.
+Intent JSON : {"intent":"inventory_check","order_id":null,"phone":null}
+Stop reason : completed
+Steps used  : 2
+Tokens used : 1874
+Trace:
+  [Intent] {"intent":"inventory_check","order_id":null,"phone":null}
+  [Step 1] Tool call: check_inventory({'keyword': 'bàn tròn tiệc'})
+  [Step 1] Observation: {"found": true, "items": [{"sku": "EQ-001", "name": "Bàn tròn tiệc 1.6m", "available_qty": 45, "unit_price_vnd": 150000, "warehouse_location": "Kho A - Khu Bàn Ghế", "condition": "Tốt"}]}
+  [Step 1] Tool call: check_inventory({'keyword': 'sân khấu lắp ghép'})
+  [Step 1] Observation: {"found": true, "items": [{"sku": "EQ-004", "name": "Sân khấu lắp ghép 4m x 6m", "available_qty": 0, "unit_price_vnd": 6500000, "warehouse_location": "Kho C - Khu Sân Khấu", "condition": "Đang cho thuê hết"}]}
+  [Step 2] Final answer generated (tokens_used=1874)
+Final Answer:
+Chào bạn, bên mình đã kiểm tra tồn kho cuối tuần này, kết quả như sau:
+
+**1. Bàn tròn tiệc 1.6m (SKU: EQ-001)**
+- Tồn kho: **45 chiếc** → đáp ứng đủ nhu cầu 20 chiếc của bạn ✅
+- Giá thuê dự kiến: **150.000đ/chiếc**
+- Tình trạng: Tốt
+
+**2. Sân khấu lắp ghép 4m x 6m (SKU: EQ-004)**
+- Tồn kho: **0** → hiện đang cho thuê hết, **không còn sẵn** cho cuối tuần này ❌
+- Giá thuê dự kiến (tham khảo): 6.500000đ
+
+**Gợi ý:**
+- Về bàn tròn, bạn có thể đặt ngay 20 chiếc.
+- Về sân khấu, bạn vui lòng liên hệ nhân viên hỗ trợ để được tư vấn phương án thay thế (kích thước khác, thời điểm khác) hoặc đặt giữ chỗ nếu có đơn trả lại sớm.
+
+Bạn có muốn mình hỗ trợ thêm thông tin gì không?
+
+--- CÂU HỎI 3 ---
+Query       : Kiểm tra giúp mình đơn ORD-999 xem mấy giờ giao hàng nhé.
+Intent JSON : {"intent":"order_lookup","order_id":"ORD-999","phone":null}
+Stop reason : completed
+Steps used  : 2
+Tokens used : 1566
+Trace:
+  [Intent] {"intent":"order_lookup","order_id":"ORD-999","phone":null}
+  [Step 1] Tool call: lookup_order({'order_id': 'ORD-999'})
+  [Step 1] Observation: {"found": false, "message": "Không tìm thấy đơn hàng khớp với order_id='ORD-999', phone=None."}
+  [Step 2] Final answer generated (tokens_used=1566)
+Final Answer:
+Xin chào anh/chị,
+
+Mình đã tra cứu đơn hàng **ORD-999** nhưng hệ thống **không tìm thấy** đơn hàng này.
+
+Để hỗ trợ chính xác, anh/chị vui lòng kiểm tra lại:
+- **Mã đơn hàng** (đúng định dạng, ví dụ: ORD-001)
+- Hoặc cung cấp **số điện thoại** đã dùng khi đặt hàng
+
+Sau khi có thông tin, mình sẽ tra cứu lại và cập nhật lịch giao hàng cho anh/chị ngay ạ. Nếu vẫn không tìm thấy, anh/chị có thể liên hệ trực tiếp nhân viên hỗ trợ của Viet Eventory để được xử lý nhanh hơn.
