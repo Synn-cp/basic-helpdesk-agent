@@ -46,5 +46,53 @@
     "unit_price_vnd": 180000,
     "warehouse_location": "Kho B - Khu Ánh Sáng",
     "condition": "Tốt"
+  },
+  {
+    "sku": "EQ-007",
+    "name": "Thảm sự kiện đỏ (cuộn 2m x 10m)",
+    "available_qty": 30,
+    "unit_price_vnd": 250000,
+    "warehouse_location": "Kho A - Khu Trang Trí",
+    "condition": "Tốt"
+  },
+  {
+    "sku": "EQ-008",
+    "name": "Vách ngăn gian hàng tiêu chuẩn 2.5m x 1m",
+    "available_qty": 40,
+    "unit_price_vnd": 300000,
+    "warehouse_location": "Kho C - Khu Triển Lãm",
+    "condition": "Tốt"
+  },
+  {
+    "sku": "EQ-009",
+    "name": "Bộ micro không dây đôi kèm mixer 6 kênh",
+    "available_qty": 10,
+    "unit_price_vnd": 900000,
+    "warehouse_location": "Kho B - Khu Âm Thanh",
+    "condition": "Tốt"
+  },
+  {
+    "sku": "EQ-010",
+    "name": "Bộ máy chiếu Full HD & màn chiếu 120 inch",
+    "available_qty": 0,
+    "unit_price_vnd": 1200000,
+    "warehouse_location": "Kho B - Khu Trình Chiếu",
+    "condition": "Đang bảo trì"
+  },
+  {
+    "sku": "EQ-011",
+    "name": "Nhà bạt sự kiện di động 3m x 6m",
+    "available_qty": 7,
+    "unit_price_vnd": 2200000,
+    "warehouse_location": "Kho C - Khu Ngoại Trời",
+    "condition": "Tốt"
+  },
+  {
+    "sku": "EQ-012",
+    "name": "Quạt hơi nước công nghiệp 100L",
+    "available_qty": 18,
+    "unit_price_vnd": 450000,
+    "warehouse_location": "Kho A - Khu Làm Mát",
+    "condition": "Tốt"
   }
 ]
