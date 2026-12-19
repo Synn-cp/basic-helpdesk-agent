@@ -1,0 +1,50 @@
+[
+  {
+    "id": "RAG-01",
+    "query": "Đơn hàng 12 triệu đồng thì cần đặt cọc bao nhiêu phần trăm để giữ lịch thiết bị?",
+    "expected_sources": ["chinh_sach_dat_coc.md"],
+    "notes": "Kiểm tra quy định mức đặt cọc 50% cho đơn >= 10.000.000 VNĐ và hiệu lực giữ lịch."
+  },
+  {
+    "id": "RAG-02",
+    "query": "huy don truoc 5 ngay co duoc hoan coc bao nhieu phan tram vay shop",
+    "expected_sources": ["chinh_sach_huy_doi_lich.md"],
+    "notes": "Câu hỏi tiếng Việt không dấu, ngôn ngữ đời thường về mốc 3–6 ngày hoàn 50% cọc."
+  },
+  {
+    "id": "RAG-03",
+    "query": "Sự kiện tổ chức trên tầng cao không có thang máy thì có phí bốc xếp và thời gian setup trước giờ G thế nào?",
+    "expected_sources": ["chinh_sach_van_chuyen_lap_dat.md"],
+    "notes": "Kiểm tra quy định mặt bằng, thang máy, bốc xếp và lắp đặt trước giờ G."
+  },
+  {
+    "id": "RAG-04",
+    "query": "Bàn ghế bị xước mờ nhẹ ngoài trời do dùng bình thường thì có phải đền bù hư hỏng không?",
+    "expected_sources": ["chinh_sach_den_bu_hu_hong.md"],
+    "notes": "Kiểm tra phân biệt hao mòn tự nhiên miễn trừ trách nhiệm với hư hỏng phải đền bù."
+  },
+  {
+    "id": "RAG-05",
+    "query": "muon gia han them gio thue thiet bi voi phu thu ca dem le tet tinh sao",
+    "expected_sources": ["chinh_sach_thoi_gian_thue_gia_han.md"],
+    "notes": "Câu hỏi tiếng Việt không dấu, ngôn ngữ đời thường về gia hạn và phụ thu ngoài giờ/lễ Tết."
+  },
+  {
+    "id": "RAG-06",
+    "query": "Đang diễn ra sự kiện mà micro mất sóng loa hỏng thì bao lâu kỹ thuật viên tới hiện trường và có đổi thiết bị dự phòng không?",
+    "expected_sources": ["chinh_sach_xu_ly_su_co.md"],
+    "notes": "Kiểm tra SLA kỹ thuật viên 15 phút/60–90 phút và đổi thiết bị dự phòng khi có sự cố."
+  },
+  {
+    "id": "RAG-07",
+    "query": "Tôi muốn yêu cầu xuất hóa đơn VAT điện tử và hỏi phương thức thanh toán chuyển khoản",
+    "expected_sources": ["faq_thanh_toan_hoa_don.md"],
+    "notes": "Kiểm tra FAQ thanh toán, xuất hóa đơn VAT điện tử và thông tin cần cung cấp."
+  },
+  {
+    "id": "RAG-08",
+    "query": "Khi tra cứu đơn hàng công ty có quy định xác minh danh tính và bảo vệ dữ liệu cá nhân như thế nào?",
+    "expected_sources": ["chinh_sach_bao_mat_thong_tin.md"],
+    "notes": "Kiểm tra chính sách bảo mật thông tin, đối chiếu mã đơn/SĐT và phạm vi hỗ trợ an toàn."
+  }
+]
