@@ -42,5 +42,291 @@
       {"sku": "EQ-003", "name": "Loa kéo công suất lớn 1000W", "qty": 1}
     ],
     "total_vnd": 4200000
+  },
+  {
+    "order_id": "ORD-004",
+    "customer_name": "Phạm Văn Minh",
+    "phone": "0909100004",
+    "event_date": "2026-12-28",
+    "setup_time": "08:00",
+    "status": "pending",
+    "delivery_address": "Sảnh mẫu A1, Số 12 Đường giả lập 1, Quận 1, TP.HCM",
+    "items": [
+      {"sku": "EQ-001", "name": "Bàn tròn tiệc 1.6m", "qty": 10},
+      {"sku": "EQ-002", "name": "Ghế banquet có áo phủ", "qty": 80},
+      {"sku": "EQ-007", "name": "Thảm sự kiện đỏ (cuộn 2m x 10m)", "qty": 2}
+    ],
+    "total_vnd": 4800000
+  },
+  {
+    "order_id": "ORD-005",
+    "customer_name": "Hoàng Thị Lan",
+    "phone": "0909100005",
+    "event_date": "2027-01-05",
+    "setup_time": "09:30",
+    "status": "pending",
+    "delivery_address": "Hội trường mẫu B2, Số 45 Đường giả lập 2, Quận 3, TP.HCM",
+    "items": [
+      {"sku": "EQ-004", "name": "Sân khấu lắp ghép 4m x 6m", "qty": 1},
+      {"sku": "EQ-005", "name": "Khung backdrop sắt 3m x 5m", "qty": 1},
+      {"sku": "EQ-009", "name": "Bộ micro không dây đôi kèm mixer 6 kênh", "qty": 2},
+      {"sku": "EQ-006", "name": "Đèn Par LED sân khấu", "qty": 10}
+    ],
+    "total_vnd": 11800000
+  },
+  {
+    "order_id": "ORD-006",
+    "customer_name": "Vũ Đức Huy",
+    "phone": "0909100006",
+    "event_date": "2026-12-24",
+    "setup_time": "13:00",
+    "status": "pending",
+    "delivery_address": "Sân vận động mẫu C3, Số 78 Đường giả lập 3, Quận Bình Thạnh, TP.HCM",
+    "items": [
+      {"sku": "EQ-003", "name": "Loa kéo công suất lớn 1000W", "qty": 2},
+      {"sku": "EQ-009", "name": "Bộ micro không dây đôi kèm mixer 6 kênh", "qty": 1},
+      {"sku": "EQ-012", "name": "Quạt hơi nước công nghiệp 100L", "qty": 4}
+    ],
+    "total_vnd": 4200000
+  },
+  {
+    "order_id": "ORD-007",
+    "customer_name": "Đặng Thảo Vy",
+    "phone": "0909100007",
+    "event_date": "2026-12-27",
+    "setup_time": "07:30",
+    "status": "confirmed",
+    "delivery_address": "Nhà hàng tiệc mẫu D4, Số 20 Đường giả lập 4, Quận Tân Bình, TP.HCM",
+    "items": [
+      {"sku": "EQ-001", "name": "Bàn tròn tiệc 1.6m", "qty": 15},
+      {"sku": "EQ-002", "name": "Ghế banquet có áo phủ", "qty": 120},
+      {"sku": "EQ-012", "name": "Quạt hơi nước công nghiệp 100L", "qty": 6}
+    ],
+    "total_vnd": 9150000
+  },
+  {
+    "order_id": "ORD-008",
+    "customer_name": "Bùi Quang Khải",
+    "phone": "0909100008",
+    "event_date": "2026-12-30",
+    "setup_time": "06:30",
+    "status": "confirmed",
+    "delivery_address": "Khu triển lãm mẫu E5, Số 90 Đường giả lập 5, Quận 7, TP.HCM",
+    "items": [
+      {"sku": "EQ-011", "name": "Nhà bạt sự kiện di động 3m x 6m", "qty": 2},
+      {"sku": "EQ-008", "name": "Vách ngăn gian hàng tiêu chuẩn 2.5m x 1m", "qty": 12},
+      {"sku": "EQ-007", "name": "Thảm sự kiện đỏ (cuộn 2m x 10m)", "qty": 8}
+    ],
+    "total_vnd": 10000000
+  },
+  {
+    "order_id": "ORD-009",
+    "customer_name": "Ngô Thanh Tùng",
+    "phone": "0909100009",
+    "event_date": "2027-01-03",
+    "setup_time": "10:00",
+    "status": "confirmed",
+    "delivery_address": "Trung tâm sự kiện mẫu F6, Số 15 Đường giả lập 6, TP. Thủ Đức, TP.HCM",
+    "items": [
+      {"sku": "EQ-004", "name": "Sân khấu lắp ghép 4m x 6m", "qty": 1},
+      {"sku": "EQ-005", "name": "Khung backdrop sắt 3m x 5m", "qty": 2},
+      {"sku": "EQ-006", "name": "Đèn Par LED sân khấu", "qty": 16}
+    ],
+    "total_vnd": 12780000
+  },
+  {
+    "order_id": "ORD-010",
+    "customer_name": "Đỗ Mỹ Linh",
+    "phone": "0909100010",
+    "event_date": "2027-01-10",
+    "setup_time": "08:00",
+    "status": "confirmed",
+    "delivery_address": "Sảnh hội chợ mẫu G7, Số 33 Đường giả lập 7, Quận 10, TP.HCM",
+    "items": [
+      {"sku": "EQ-008", "name": "Vách ngăn gian hàng tiêu chuẩn 2.5m x 1m", "qty": 20},
+      {"sku": "EQ-007", "name": "Thảm sự kiện đỏ (cuộn 2m x 10m)", "qty": 10}
+    ],
+    "total_vnd": 8500000
+  },
+  {
+    "order_id": "ORD-011",
+    "customer_name": "Lý Gia Hưng",
+    "phone": "0909100011",
+    "event_date": "2026-12-26",
+    "setup_time": "15:00",
+    "status": "confirmed",
+    "delivery_address": "Công viên mẫu H8, Số 56 Đường giả lập 8, Quận Gò Vấp, TP.HCM",
+    "items": [
+      {"sku": "EQ-001", "name": "Bàn tròn tiệc 1.6m", "qty": 12},
+      {"sku": "EQ-002", "name": "Ghế banquet có áo phủ", "qty": 100},
+      {"sku": "EQ-003", "name": "Loa kéo công suất lớn 1000W", "qty": 1}
+    ],
+    "total_vnd": 6050000
+  },
+  {
+    "order_id": "ORD-012",
+    "customer_name": "Phạm Văn Minh",
+    "phone": "0909100004",
+    "event_date": "2026-12-22",
+    "setup_time": "16:00",
+    "status": "confirmed",
+    "delivery_address": "Tòa nhà mẫu A2, Số 18 Đường giả lập 1, Quận 1, TP.HCM",
+    "items": [
+      {"sku": "EQ-005", "name": "Khung backdrop sắt 3m x 5m", "qty": 1},
+      {"sku": "EQ-009", "name": "Bộ micro không dây đôi kèm mixer 6 kênh", "qty": 2},
+      {"sku": "EQ-006", "name": "Đèn Par LED sân khấu", "qty": 8}
+    ],
+    "total_vnd": 4940000
+  },
+  {
+    "order_id": "ORD-013",
+    "customer_name": "Phan Ngọc Bích",
+    "phone": "0909100013",
+    "event_date": "2026-12-24",
+    "setup_time": "07:00",
+    "status": "confirmed",
+    "delivery_address": "Khu đô thị mẫu I9, Số 102 Đường giả lập 9, Huyện Nhà Bè, TP.HCM",
+    "items": [
+      {"sku": "EQ-011", "name": "Nhà bạt sự kiện di động 3m x 6m", "qty": 3},
+      {"sku": "EQ-001", "name": "Bàn tròn tiệc 1.6m", "qty": 20},
+      {"sku": "EQ-002", "name": "Ghế banquet có áo phủ", "qty": 150}
+    ],
+    "total_vnd": 14850000
+  },
+  {
+    "order_id": "ORD-014",
+    "customer_name": "Trịnh Hữu Phước",
+    "phone": "0909100014",
+    "event_date": "2026-12-25",
+    "setup_time": "11:30",
+    "status": "confirmed",
+    "delivery_address": "Quảng trường mẫu J10, Số 64 Đường giả lập 10, Quận Phú Nhuận, TP.HCM",
+    "items": [
+      {"sku": "EQ-003", "name": "Loa kéo công suất lớn 1000W", "qty": 2},
+      {"sku": "EQ-012", "name": "Quạt hơi nước công nghiệp 100L", "qty": 5},
+      {"sku": "EQ-007", "name": "Thảm sự kiện đỏ (cuộn 2m x 10m)", "qty": 6}
+    ],
+    "total_vnd": 5250000
+  },
+  {
+    "order_id": "ORD-015",
+    "customer_name": "Trương Bảo Trâm",
+    "phone": "0909100015",
+    "event_date": "2026-12-20",
+    "setup_time": "13:30",
+    "status": "confirmed",
+    "delivery_address": "Phòng hội thảo mẫu K11, Số 27 Đường giả lập 11, Quận 5, TP.HCM",
+    "items": [
+      {"sku": "EQ-008", "name": "Vách ngăn gian hàng tiêu chuẩn 2.5m x 1m", "qty": 10},
+      {"sku": "EQ-009", "name": "Bộ micro không dây đôi kèm mixer 6 kênh", "qty": 1},
+      {"sku": "EQ-006", "name": "Đèn Par LED sân khấu", "qty": 6}
+    ],
+    "total_vnd": 4980000
+  },
+  {
+    "order_id": "ORD-016",
+    "customer_name": "Võ Thành Đạt",
+    "phone": "0909100016",
+    "event_date": "2026-12-21",
+    "setup_time": "06:00",
+    "status": "confirmed",
+    "delivery_address": "Bãi cỏ mẫu L12, Số 81 Đường giả lập 12, Huyện Bình Chánh, TP.HCM",
+    "items": [
+      {"sku": "EQ-011", "name": "Nhà bạt sự kiện di động 3m x 6m", "qty": 2},
+      {"sku": "EQ-001", "name": "Bàn tròn tiệc 1.6m", "qty": 25},
+      {"sku": "EQ-002", "name": "Ghế banquet có áo phủ", "qty": 200}
+    ],
+    "total_vnd": 15150000
+  },
+  {
+    "order_id": "ORD-017",
+    "customer_name": "Cao Minh Quân",
+    "phone": "0909100017",
+    "event_date": "2026-12-19",
+    "setup_time": "07:00",
+    "status": "delivering",
+    "delivery_address": "Sảnh đón mẫu M13, Số 19 Đường giả lập 13, Quận 4, TP.HCM",
+    "items": [
+      {"sku": "EQ-005", "name": "Khung backdrop sắt 3m x 5m", "qty": 2},
+      {"sku": "EQ-003", "name": "Loa kéo công suất lớn 1000W", "qty": 2},
+      {"sku": "EQ-007", "name": "Thảm sự kiện đỏ (cuộn 2m x 10m)", "qty": 4}
+    ],
+    "total_vnd": 5900000
+  },
+  {
+    "order_id": "ORD-018",
+    "customer_name": "Đinh Hải Yến",
+    "phone": "0909100018",
+    "event_date": "2026-12-19",
+    "setup_time": "15:30",
+    "status": "delivering",
+    "delivery_address": "Sân khấu ngoài trời mẫu N14, Số 52 Đường giả lập 14, Quận 12, TP.HCM",
+    "items": [
+      {"sku": "EQ-001", "name": "Bàn tròn tiệc 1.6m", "qty": 16},
+      {"sku": "EQ-002", "name": "Ghế banquet có áo phủ", "qty": 160},
+      {"sku": "EQ-011", "name": "Nhà bạt sự kiện di động 3m x 6m", "qty": 1},
+      {"sku": "EQ-012", "name": "Quạt hơi nước công nghiệp 100L", "qty": 4}
+    ],
+    "total_vnd": 12000000
+  },
+  {
+    "order_id": "ORD-019",
+    "customer_name": "Mai Xuân Trường",
+    "phone": "0909100019",
+    "event_date": "2026-12-05",
+    "setup_time": "09:00",
+    "status": "completed",
+    "delivery_address": "Phòng chiếu mẫu O15, Số 37 Đường giả lập 15, Quận Tân Phú, TP.HCM",
+    "items": [
+      {"sku": "EQ-010", "name": "Bộ máy chiếu Full HD & màn chiếu 120 inch", "qty": 2},
+      {"sku": "EQ-009", "name": "Bộ micro không dây đôi kèm mixer 6 kênh", "qty": 1},
+      {"sku": "EQ-003", "name": "Loa kéo công suất lớn 1000W", "qty": 1}
+    ],
+    "total_vnd": 4050000
+  },
+  {
+    "order_id": "ORD-020",
+    "customer_name": "Hồ Khánh An",
+    "phone": "0909100020",
+    "event_date": "2026-12-12",
+    "setup_time": "10:30",
+    "status": "completed",
+    "delivery_address": "Gian hàng mẫu P16, Số 73 Đường giả lập 16, Quận 6, TP.HCM",
+    "items": [
+      {"sku": "EQ-008", "name": "Vách ngăn gian hàng tiêu chuẩn 2.5m x 1m", "qty": 15},
+      {"sku": "EQ-007", "name": "Thảm sự kiện đỏ (cuộn 2m x 10m)", "qty": 5},
+      {"sku": "EQ-006", "name": "Đèn Par LED sân khấu", "qty": 10}
+    ],
+    "total_vnd": 7550000
+  },
+  {
+    "order_id": "ORD-021",
+    "customer_name": "Lâm Nhật Nam",
+    "phone": "0909100021",
+    "event_date": "2026-12-29",
+    "setup_time": "08:00",
+    "status": "cancelled",
+    "delivery_address": "Nhà văn hóa mẫu Q17, Số 41 Đường giả lập 17, Quận 8, TP.HCM",
+    "items": [
+      {"sku": "EQ-001", "name": "Bàn tròn tiệc 1.6m", "qty": 10},
+      {"sku": "EQ-002", "name": "Ghế banquet có áo phủ", "qty": 80},
+      {"sku": "EQ-012", "name": "Quạt hơi nước công nghiệp 100L", "qty": 2}
+    ],
+    "total_vnd": 5200000
+  },
+  {
+    "order_id": "ORD-022",
+    "customer_name": "Tô Phương Thảo",
+    "phone": "0909100022",
+    "event_date": "2026-12-31",
+    "setup_time": "12:00",
+    "status": "refunded",
+    "delivery_address": "Khu phức hợp mẫu R18, Số 88 Đường giả lập 18, TP. Thủ Đức, TP.HCM",
+    "items": [
+      {"sku": "EQ-004", "name": "Sân khấu lắp ghép 4m x 6m", "qty": 1},
+      {"sku": "EQ-005", "name": "Khung backdrop sắt 3m x 5m", "qty": 1},
+      {"sku": "EQ-011", "name": "Nhà bạt sự kiện di động 3m x 6m", "qty": 1}
+    ],
+    "total_vnd": 10400000
   }
 ]
